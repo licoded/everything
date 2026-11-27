@@ -1,0 +1,3 @@
+#!/bin/sh
+# Usage: probe <any node-based command> [args...]
+NODE_OPTIONS="--require $(cd "$(dirname "$0")" && pwd)/probe.cjs" exec "$@"

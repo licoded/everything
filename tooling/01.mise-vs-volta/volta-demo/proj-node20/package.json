@@ -1,0 +1,7 @@
+{
+  "name": "volta-proj-node20",
+  "private": true,
+  "volta": {
+    "node": "20.20.2"
+  }
+}
